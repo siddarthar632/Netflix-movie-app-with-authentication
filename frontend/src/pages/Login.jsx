@@ -85,7 +85,7 @@ const Login = () => {
                     <div className="mt-[20px] text-left text-[#b3b3b3]">
                         <p className="text-[16px] mb-4">
                             New to Netflix?{' '}
-                            <Link to="/signup" className="text-white hover:underline transition ml-1 font-medium bg-transparent">
+                            <Link to="/signup" className="text-white underline hover:no-underline transition ml-1 font-medium bg-transparent">
                                 Sign up now.
                             </Link>
                         </p>

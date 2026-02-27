@@ -39,22 +39,21 @@ const Navbar = () => {
                 </div>
             ) : (
                 <div className="flex items-center mr-8">
-                    {/* Only show Sign In button on Sign Up page */}
-                    {!isLoginPage && (
-                        <Link to='/login'>
-                            <button className='text-white bg-black px-4 py-1 rounded-[4px] cursor-pointer border border-black hover:border-transparent hover:bg-[#e50914] transition duration-200 font-semibold text-xs'>
-                                Sign In
-                            </button>
-                        </Link>
-                    )}
+                    {/* Hide buttons on login/signup pages */}
+                    {!isLoginPage && !isSignupPage && (
+                        <>
+                            <Link to='/login'>
+                                <button className='text-white bg-black px-4 py-1 rounded-[4px] cursor-pointer border border-black hover:border-transparent hover:bg-[#e50914] transition duration-200 font-semibold text-xs'>
+                                    Sign In
+                                </button>
+                            </Link>
 
-                    {/* Only show Sign Up button on Sign In page */}
-                    {!isSignupPage && !isLoginPage && (
-                        <Link to='/signup'>
-                            <button className='bg-black px-4 py-1 rounded-[4px] cursor-pointer text-white ml-4 hover:bg-[#b20710] transition font-semibold text-xs'>
-                                Sign Up
-                            </button>
-                        </Link>
+                            <Link to='/signup'>
+                                <button className='bg-black px-4 py-1 rounded-[4px] cursor-pointer text-white ml-4 hover:bg-[#b20710] transition font-semibold text-xs'>
+                                    Sign Up
+                                </button>
+                            </Link>
+                        </>
                     )}
                 </div>
             )}
